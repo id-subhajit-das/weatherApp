@@ -1,0 +1,85 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  color: #fff;
+  background-color: #1f2836;
+}
+
+h1 {
+  color: rgb(2, 165, 29);
+}
+
+input {
+  outline: unset;
+  font-size: x-large;
+  padding: 5px;
+  border-radius: 5px;
+  font-style: italic;
+  font-weight: 100;
+  color: #4d4d50;
+}
+.btn {
+  font-size: x-large;
+  font-weight: 600;
+  padding: 10px 30px;
+  border-radius: 5px;
+  font-style: italic;
+  border: unset;
+  color: #fff;
+  background-color: rgb(2, 165, 29);
+}
+.input-search-button {
+  display: flex;
+  gap: 15px;
+}
+.output {
+  position: relative;
+  display: none;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+  border: 1px solid rgb(2, 165, 29);
+  border-radius: 10px;
+}
+.temp-output-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 70px 20px;
+  background-color: aliceblue;
+  border-radius: 10px;
+  color: #1f2836;
+  font-size: large;
+  font-weight: 600;
+  gap: 10px;
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: rgb(2, 165, 29);
+  font-size: x-large;
+  font-weight: 500;
+}
+.logo-title {
+  text-align: center;
+  width: 200px;
+}
+.logo-image {
+  width: 200px;
+}
+
+.error-msg {
+  display: none;
+  text-align: center;
+  color: red;
+  font-size: xx-large;
+  font-weight: 700;
+}
